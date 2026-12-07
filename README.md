@@ -38,15 +38,21 @@ Details are in [docs/DESIGN_AND_ARCHITECTURE.md](docs/DESIGN_AND_ARCHITECTURE.md
 ## Run it locally
 
 ```bash
-.venv/bin/python scripts/serve.py
+python3 scripts/serve.py
 ```
 - It serves http://localhost:8080 and prints a LAN address for the iPad.
 - It needs only the Python standard library.
 
+To fine-tune the font, curriculum, or audio (`scripts/generate_precursive_font.py`, `scripts/build_audio_uk.py`), install the optional build dependencies:
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+```
+
 ## Check and deploy
 
 ```bash
-.venv/bin/python scripts/check_all.py --dist
+python3 scripts/check_all.py --dist
 ```
 - This runs all tests and checks, then builds `dist/` with the privacy check.
 - To deploy, follow SOP 6 in [docs/OPERATIONS_AND_DEPLOYMENT_SOP.md](docs/OPERATIONS_AND_DEPLOYMENT_SOP.md).
@@ -58,4 +64,9 @@ Details are in [docs/DESIGN_AND_ARCHITECTURE.md](docs/DESIGN_AND_ARCHITECTURE.md
 - Handwriting font (`UKPreCursive.ttf` v9.1): [docs/UKPreCursive_DESIGN.md](docs/UKPreCursive_DESIGN.md)
 - Roadmap (Speak & Judge): [docs/FUTURE_SPEAK_AND_JUDGE_PLAN.md](docs/FUTURE_SPEAK_AND_JUDGE_PLAN.md)
 - Guide for coding agents: [CLAUDE.md](CLAUDE.md)
-- License: [MIT](LICENSE)
+
+## License & Third-Party Assets
+
+- **Code, documentation, and original fonts (`UKPreCursive.ttf`, `UKCursiveJoined.ttf`)**: [MIT License](LICENSE).
+- **`app/audio/uk_human/`**: Real UK teacher phoneme recordings from [Buzzphonics](https://github.com/buzzphonics) (MIT License).
+- **Neural voice word audio (`app/audio/bf_*`, `bm_*`, `us_*`, `au_*`)**: Pre-generated using Microsoft Edge TTS (`edge-tts`) for out-of-the-box convenience; subject to Microsoft's terms of use and can be regenerated locally via `scripts/build_audio_uk.py`.
