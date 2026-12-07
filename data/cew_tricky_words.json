@@ -1,0 +1,345 @@
+[
+  {
+    "word": "the",
+    "unlock_week": "p2_w3",
+    "phase": 2,
+    "ipa": "ðə",
+    "tricky_indices": [
+      0,
+      1,
+      2
+    ],
+    "note": "Unstressed th+e; recognize whole word quickly."
+  },
+  {
+    "word": "to",
+    "unlock_week": "p2_w4",
+    "phase": 2,
+    "ipa": "tˈuː",
+    "tricky_indices": [
+      1
+    ],
+    "note": "The 'o' makes a long /uː/ sound."
+  },
+  {
+    "word": "into",
+    "unlock_week": "p2_w4",
+    "phase": 2,
+    "ipa": "ˈɪntuː",
+    "tricky_indices": [
+      3
+    ],
+    "note": "in + to; final 'o' makes /uː/."
+  },
+  {
+    "word": "no",
+    "unlock_week": "p2_w5",
+    "phase": 2,
+    "ipa": "nˈəʊ",
+    "tricky_indices": [
+      1
+    ],
+    "note": "The 'o' says its letter name /əʊ/."
+  },
+  {
+    "word": "I",
+    "unlock_week": "p2_w5",
+    "phase": 2,
+    "ipa": "ˈaɪ",
+    "tricky_indices": [
+      0
+    ],
+    "note": "Capital I says /aɪ/."
+  },
+  {
+    "word": "go",
+    "unlock_week": "p2_w6",
+    "phase": 2,
+    "ipa": "ɡˈəʊ",
+    "tricky_indices": [
+      1
+    ],
+    "note": "The 'o' says /əʊ/."
+  },
+  {
+    "word": "me",
+    "unlock_week": "p3_w1",
+    "phase": 3,
+    "ipa": "mˈiː",
+    "tricky_indices": [
+      1
+    ],
+    "note": "Single 'e' makes long /iː/."
+  },
+  {
+    "word": "we",
+    "unlock_week": "p3_w2",
+    "phase": 3,
+    "ipa": "wˈiː",
+    "tricky_indices": [
+      1
+    ],
+    "note": "Single 'e' makes long /iː/."
+  },
+  {
+    "word": "be",
+    "unlock_week": "p3_w2",
+    "phase": 3,
+    "ipa": "bˈiː",
+    "tricky_indices": [
+      1
+    ],
+    "note": "Single 'e' makes long /iː/."
+  },
+  {
+    "word": "he",
+    "unlock_week": "p3_w3",
+    "phase": 3,
+    "ipa": "hˈiː",
+    "tricky_indices": [
+      1
+    ],
+    "note": "Single 'e' makes long /iː/."
+  },
+  {
+    "word": "she",
+    "unlock_week": "p3_w3",
+    "phase": 3,
+    "ipa": "ʃˈiː",
+    "tricky_indices": [
+      2
+    ],
+    "note": "'sh' is regular; 'e' makes long /iː/."
+  },
+  {
+    "word": "was",
+    "unlock_week": "p3_w4",
+    "phase": 3,
+    "ipa": "wˈɒz",
+    "tricky_indices": [
+      1,
+      2
+    ],
+    "note": "'a' sounds like /ɒ/ and 's' sounds like /z/."
+  },
+  {
+    "word": "you",
+    "unlock_week": "p3_w4",
+    "phase": 3,
+    "ipa": "jˈuː",
+    "tricky_indices": [
+      1,
+      2
+    ],
+    "note": "'ou' makes /uː/."
+  },
+  {
+    "word": "they",
+    "unlock_week": "p3_w5",
+    "phase": 3,
+    "ipa": "ðˈeɪ",
+    "tricky_indices": [
+      2,
+      3
+    ],
+    "note": "'th' is voiced; 'ey' makes /eɪ/."
+  },
+  {
+    "word": "all",
+    "unlock_week": "p3_w5",
+    "phase": 3,
+    "ipa": "ˈɔːl",
+    "tricky_indices": [
+      0
+    ],
+    "note": "'a' before 'll' makes /ɔː/."
+  },
+  {
+    "word": "are",
+    "unlock_week": "p3_w6",
+    "phase": 3,
+    "ipa": "ˈɑː",
+    "tricky_indices": [
+      0,
+      1,
+      2
+    ],
+    "note": "Whole word says /ɑː/ (silent e)."
+  },
+  {
+    "word": "my",
+    "unlock_week": "p3_w6",
+    "phase": 3,
+    "ipa": "mˈaɪ",
+    "tricky_indices": [
+      1
+    ],
+    "note": "'y' at the end makes /aɪ/."
+  },
+  {
+    "word": "her",
+    "unlock_week": "p3_w7",
+    "phase": 3,
+    "ipa": "hˈɜː",
+    "tricky_indices": [
+      1,
+      2
+    ],
+    "note": "Stressed 'er' makes /ɜː/."
+  },
+  {
+    "word": "said",
+    "unlock_week": "p4_w1",
+    "phase": 4,
+    "ipa": "sˈɛd",
+    "tricky_indices": [
+      1,
+      2
+    ],
+    "note": "'ai' here sounds like short /ɛ/."
+  },
+  {
+    "word": "have",
+    "unlock_week": "p4_w1",
+    "phase": 4,
+    "ipa": "hˈav",
+    "tricky_indices": [
+      3
+    ],
+    "note": "Silent 'e' at the end; 'a' stays short /a/."
+  },
+  {
+    "word": "like",
+    "unlock_week": "p4_w1",
+    "phase": 4,
+    "ipa": "lˈaɪk",
+    "tricky_indices": [
+      1,
+      3
+    ],
+    "note": "Split digraph i-e makes /aɪ/ (taught in Phase 5)."
+  },
+  {
+    "word": "so",
+    "unlock_week": "p4_w1",
+    "phase": 4,
+    "ipa": "sˈəʊ",
+    "tricky_indices": [
+      1
+    ],
+    "note": "Single 'o' makes /əʊ/."
+  },
+  {
+    "word": "do",
+    "unlock_week": "p4_w2",
+    "phase": 4,
+    "ipa": "dˈuː",
+    "tricky_indices": [
+      1
+    ],
+    "note": "Single 'o' makes /uː/."
+  },
+  {
+    "word": "some",
+    "unlock_week": "p4_w2",
+    "phase": 4,
+    "ipa": "sˈʌm",
+    "tricky_indices": [
+      1,
+      3
+    ],
+    "note": "'o-e' makes short /ʌ/."
+  },
+  {
+    "word": "come",
+    "unlock_week": "p4_w2",
+    "phase": 4,
+    "ipa": "kˈʌm",
+    "tricky_indices": [
+      1,
+      3
+    ],
+    "note": "'o-e' makes short /ʌ/."
+  },
+  {
+    "word": "were",
+    "unlock_week": "p4_w2",
+    "phase": 4,
+    "ipa": "wˈɜː",
+    "tricky_indices": [
+      1,
+      2,
+      3
+    ],
+    "note": "'ere' here sounds like /ɜː/."
+  },
+  {
+    "word": "there",
+    "unlock_week": "p4_w3",
+    "phase": 4,
+    "ipa": "ðˈeə",
+    "tricky_indices": [
+      2,
+      3,
+      4
+    ],
+    "note": "'th' is voiced; 'ere' sounds like /eə/."
+  },
+  {
+    "word": "little",
+    "unlock_week": "p4_w3",
+    "phase": 4,
+    "ipa": "lˈɪtəl",
+    "tricky_indices": [
+      4,
+      5
+    ],
+    "note": "'le' at the end makes /əl/."
+  },
+  {
+    "word": "one",
+    "unlock_week": "p4_w3",
+    "phase": 4,
+    "ipa": "wˈʌn",
+    "tricky_indices": [
+      0,
+      1,
+      2
+    ],
+    "note": "Starts with hidden /w/ sound: /wʌn/."
+  },
+  {
+    "word": "when",
+    "unlock_week": "p4_w3",
+    "phase": 4,
+    "ipa": "wˈɛn",
+    "tricky_indices": [
+      0,
+      1
+    ],
+    "note": "'wh' makes /w/."
+  },
+  {
+    "word": "out",
+    "unlock_week": "p4_w4",
+    "phase": 4,
+    "ipa": "ˈaʊt",
+    "tricky_indices": [
+      0,
+      1
+    ],
+    "note": "'ou' makes /aʊ/ (taught in Phase 5)."
+  },
+  {
+    "word": "what",
+    "unlock_week": "p4_w4",
+    "phase": 4,
+    "ipa": "wˈɒt",
+    "tricky_indices": [
+      0,
+      1,
+      2
+    ],
+    "note": "'wh' makes /w/ and 'a' sounds like /ɒ/."
+  }
+]

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Printable A4 Phonics &amp; UK Cursive Worksheets · Reception Phonics Explorer</title>
+  <link rel="stylesheet" href="./worksheet.css" />
+</head>
+<body>
+  <div class="ws-toolbar">
+    <div class="ws-toolbar-group">
+      <a class="ws-btn secondary" href="/">← Back to App</a>
+      <label class="ws-pill">
+        <span>📄 Sheet:</span>
+        <select id="wsTypeSel">
+          <option value="weekly">Weekly Sounds &amp; Words Sheet</option>
+          <option value="fluency">Cumulative Reading &amp; Aliens Sheet</option>
+          <option value="families">4 UK Letter Families Handwriting Pack (4 Pages)</option>
+          <option value="flashcards">Cut-Out Zero-Spoiler Sound Flashcards</option>
+        </select>
+      </label>
+      <label class="ws-pill" id="wsWeekWrap">
+        <span>📚 Week:</span>
+        <select id="wsWeekSel"></select>
+      </label>
+      <label class="ws-pill">
+        <span>✍️ UK Script:</span>
+        <select id="wsStyleSel">
+          <option value="school">UK Reception Pre-Cursive (Lead-in + Loops)</option>
+          <option value="semi">UK Print + Flick (Playwrite GB S)</option>
+          <option value="joined">UK Joined Cursive (Playwrite GB J)</option>
+        </select>
+      </label>
+    </div>
+    <div class="ws-toolbar-group">
+      <button id="wsShuffleBtn" class="ws-btn secondary" type="button">🔀 Randomize Words</button>
+      <button id="wsResetBtn" class="ws-btn secondary" type="button">↺ Reset Order</button>
+      <button id="wsPrintBtn" class="ws-btn primary" type="button">🖨️ Print / Save A4 PDF</button>
+    </div>
+    <div style="width:100%;font-size:12px;color:#475569;padding-top:2px;">
+      家长打印说明：选择 A4 纵向、100% 缩放并开启「背景图形」以保留四线格；练习时先遮图独立拼读，再沿灰字描红与书写。
+    </div>
+  </div>
+
+  <main id="sheetsRoot" class="sheets-wrap"></main>
+
+  <script type="module" src="./src/worksheet.js"></script>
+</body>
+</html>

@@ -1,0 +1,1882 @@
+[
+  {
+    "word": "tas",
+    "type": "alien",
+    "unlock_week": "p2_w1",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "t",
+      "a",
+      "s"
+    ],
+    "kokoro_ipa": "tˈas",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_tas"
+  },
+  {
+    "word": "pap",
+    "type": "alien",
+    "unlock_week": "p2_w1",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "p",
+      "a",
+      "p"
+    ],
+    "kokoro_ipa": "pˈap",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_pap"
+  },
+  {
+    "word": "pas",
+    "type": "alien",
+    "unlock_week": "p2_w1",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "p",
+      "a",
+      "s"
+    ],
+    "kokoro_ipa": "pˈas",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_pas"
+  },
+  {
+    "word": "tat",
+    "type": "alien",
+    "unlock_week": "p2_w1",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "t",
+      "a",
+      "t"
+    ],
+    "kokoro_ipa": "tˈat",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_tat"
+  },
+  {
+    "word": "mip",
+    "type": "alien",
+    "unlock_week": "p2_w2",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "m",
+      "i",
+      "p"
+    ],
+    "kokoro_ipa": "mˈɪp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_mip"
+  },
+  {
+    "word": "nim",
+    "type": "alien",
+    "unlock_week": "p2_w2",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "n",
+      "i",
+      "m"
+    ],
+    "kokoro_ipa": "nˈɪm",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_nim"
+  },
+  {
+    "word": "dat",
+    "type": "alien",
+    "unlock_week": "p2_w2",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "d",
+      "a",
+      "t"
+    ],
+    "kokoro_ipa": "dˈat",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_dat"
+  },
+  {
+    "word": "san",
+    "type": "alien",
+    "unlock_week": "p2_w2",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "s",
+      "a",
+      "n"
+    ],
+    "kokoro_ipa": "sˈan",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_san"
+  },
+  {
+    "word": "tid",
+    "type": "alien",
+    "unlock_week": "p2_w2",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "t",
+      "i",
+      "d"
+    ],
+    "kokoro_ipa": "tˈɪd",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_tid"
+  },
+  {
+    "word": "nad",
+    "type": "alien",
+    "unlock_week": "p2_w2",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "n",
+      "a",
+      "d"
+    ],
+    "kokoro_ipa": "nˈad",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_nad"
+  },
+  {
+    "word": "pog",
+    "type": "alien",
+    "unlock_week": "p2_w3",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "p",
+      "o",
+      "g"
+    ],
+    "kokoro_ipa": "pˈɒɡ",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_pog"
+  },
+  {
+    "word": "cag",
+    "type": "alien",
+    "unlock_week": "p2_w3",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "c",
+      "a",
+      "g"
+    ],
+    "kokoro_ipa": "kˈaɡ",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_cag"
+  },
+  {
+    "word": "gip",
+    "type": "alien",
+    "unlock_week": "p2_w3",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "g",
+      "i",
+      "p"
+    ],
+    "kokoro_ipa": "ɡˈɪp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_gip"
+  },
+  {
+    "word": "tok",
+    "type": "alien",
+    "unlock_week": "p2_w3",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "t",
+      "o",
+      "k"
+    ],
+    "kokoro_ipa": "tˈɒk",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_tok"
+  },
+  {
+    "word": "kig",
+    "type": "alien",
+    "unlock_week": "p2_w3",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "k",
+      "i",
+      "g"
+    ],
+    "kokoro_ipa": "kˈɪɡ",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_kig"
+  },
+  {
+    "word": "dop",
+    "type": "alien",
+    "unlock_week": "p2_w3",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "d",
+      "o",
+      "p"
+    ],
+    "kokoro_ipa": "dˈɒp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_dop"
+  },
+  {
+    "word": "ruck",
+    "type": "alien",
+    "unlock_week": "p2_w4",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "r",
+      "u",
+      "ck"
+    ],
+    "kokoro_ipa": "ɹˈʌk",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_ruck"
+  },
+  {
+    "word": "meck",
+    "type": "alien",
+    "unlock_week": "p2_w4",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "m",
+      "e",
+      "ck"
+    ],
+    "kokoro_ipa": "mˈɛk",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_meck"
+  },
+  {
+    "word": "rud",
+    "type": "alien",
+    "unlock_week": "p2_w4",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "r",
+      "u",
+      "d"
+    ],
+    "kokoro_ipa": "ɹˈʌd",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_rud"
+  },
+  {
+    "word": "sep",
+    "type": "alien",
+    "unlock_week": "p2_w4",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "s",
+      "e",
+      "p"
+    ],
+    "kokoro_ipa": "sˈɛp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_sep"
+  },
+  {
+    "word": "teck",
+    "type": "alien",
+    "unlock_week": "p2_w4",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "t",
+      "e",
+      "ck"
+    ],
+    "kokoro_ipa": "tˈɛk",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_teck"
+  },
+  {
+    "word": "rup",
+    "type": "alien",
+    "unlock_week": "p2_w4",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "r",
+      "u",
+      "p"
+    ],
+    "kokoro_ipa": "ɹˈʌp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_rup"
+  },
+  {
+    "word": "fep",
+    "type": "alien",
+    "unlock_week": "p2_w5",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "f",
+      "e",
+      "p"
+    ],
+    "kokoro_ipa": "fˈɛp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_fep"
+  },
+  {
+    "word": "hab",
+    "type": "alien",
+    "unlock_week": "p2_w5",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "h",
+      "a",
+      "b"
+    ],
+    "kokoro_ipa": "hˈab",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_hab"
+  },
+  {
+    "word": "biff",
+    "type": "alien",
+    "unlock_week": "p2_w5",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "b",
+      "i",
+      "ff"
+    ],
+    "kokoro_ipa": "bˈɪf",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_biff"
+  },
+  {
+    "word": "bof",
+    "type": "alien",
+    "unlock_week": "p2_w5",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "b",
+      "o",
+      "f"
+    ],
+    "kokoro_ipa": "bˈɒf",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_bof"
+  },
+  {
+    "word": "hiff",
+    "type": "alien",
+    "unlock_week": "p2_w5",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "h",
+      "i",
+      "ff"
+    ],
+    "kokoro_ipa": "hˈɪf",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_hiff"
+  },
+  {
+    "word": "fub",
+    "type": "alien",
+    "unlock_week": "p2_w5",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "f",
+      "u",
+      "b"
+    ],
+    "kokoro_ipa": "fˈʌb",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_fub"
+  },
+  {
+    "word": "lut",
+    "type": "alien",
+    "unlock_week": "p2_w6",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "l",
+      "u",
+      "t"
+    ],
+    "kokoro_ipa": "lˈʌt",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_lut"
+  },
+  {
+    "word": "leb",
+    "type": "alien",
+    "unlock_week": "p2_w6",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "l",
+      "e",
+      "b"
+    ],
+    "kokoro_ipa": "lˈɛb",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_leb"
+  },
+  {
+    "word": "giss",
+    "type": "alien",
+    "unlock_week": "p2_w6",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "g",
+      "i",
+      "ss"
+    ],
+    "kokoro_ipa": "ɡˈɪs",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_giss"
+  },
+  {
+    "word": "rell",
+    "type": "alien",
+    "unlock_week": "p2_w6",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "r",
+      "e",
+      "ll"
+    ],
+    "kokoro_ipa": "ɹˈɛl",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_rell"
+  },
+  {
+    "word": "luss",
+    "type": "alien",
+    "unlock_week": "p2_w6",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "l",
+      "u",
+      "ss"
+    ],
+    "kokoro_ipa": "lˈʌs",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_luss"
+  },
+  {
+    "word": "pell",
+    "type": "alien",
+    "unlock_week": "p2_w6",
+    "unlock_phase": 2,
+    "gpc_segments": [
+      "p",
+      "e",
+      "ll"
+    ],
+    "kokoro_ipa": "pˈɛl",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_pell"
+  },
+  {
+    "word": "vop",
+    "type": "alien",
+    "unlock_week": "p3_w1",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "v",
+      "o",
+      "p"
+    ],
+    "kokoro_ipa": "vˈɒp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_vop"
+  },
+  {
+    "word": "wib",
+    "type": "alien",
+    "unlock_week": "p3_w1",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "w",
+      "i",
+      "b"
+    ],
+    "kokoro_ipa": "wˈɪb",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_wib"
+  },
+  {
+    "word": "jox",
+    "type": "alien",
+    "unlock_week": "p3_w1",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "j",
+      "o",
+      "x"
+    ],
+    "kokoro_ipa": "dʒˈɒks",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_jox"
+  },
+  {
+    "word": "vex",
+    "type": "alien",
+    "unlock_week": "p3_w1",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "v",
+      "e",
+      "x"
+    ],
+    "kokoro_ipa": "vˈɛks",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_vex"
+  },
+  {
+    "word": "wex",
+    "type": "alien",
+    "unlock_week": "p3_w1",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "w",
+      "e",
+      "x"
+    ],
+    "kokoro_ipa": "wˈɛks",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_wex"
+  },
+  {
+    "word": "jav",
+    "type": "alien",
+    "unlock_week": "p3_w1",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "j",
+      "a",
+      "v"
+    ],
+    "kokoro_ipa": "dʒˈav",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_jav"
+  },
+  {
+    "word": "zot",
+    "type": "alien",
+    "unlock_week": "p3_w2",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "z",
+      "o",
+      "t"
+    ],
+    "kokoro_ipa": "zˈɒt",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_zot"
+  },
+  {
+    "word": "yub",
+    "type": "alien",
+    "unlock_week": "p3_w2",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "y",
+      "u",
+      "b"
+    ],
+    "kokoro_ipa": "jˈʌb",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_yub"
+  },
+  {
+    "word": "queb",
+    "type": "alien",
+    "unlock_week": "p3_w2",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "qu",
+      "e",
+      "b"
+    ],
+    "kokoro_ipa": "kwˈɛb",
+    "sound_buttons": [
+      "dash",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_queb"
+  },
+  {
+    "word": "juzz",
+    "type": "alien",
+    "unlock_week": "p3_w2",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "j",
+      "u",
+      "zz"
+    ],
+    "kokoro_ipa": "dʒˈʌz",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_juzz"
+  },
+  {
+    "word": "bizz",
+    "type": "alien",
+    "unlock_week": "p3_w2",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "b",
+      "i",
+      "zz"
+    ],
+    "kokoro_ipa": "bˈɪz",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_bizz"
+  },
+  {
+    "word": "vezz",
+    "type": "alien",
+    "unlock_week": "p3_w2",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "v",
+      "e",
+      "zz"
+    ],
+    "kokoro_ipa": "vˈɛz",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_vezz"
+  },
+  {
+    "word": "chup",
+    "type": "alien",
+    "unlock_week": "p3_w3",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "ch",
+      "u",
+      "p"
+    ],
+    "kokoro_ipa": "tʃˈʌp",
+    "sound_buttons": [
+      "dash",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_chup"
+  },
+  {
+    "word": "shib",
+    "type": "alien",
+    "unlock_week": "p3_w3",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "sh",
+      "i",
+      "b"
+    ],
+    "kokoro_ipa": "ʃˈɪb",
+    "sound_buttons": [
+      "dash",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_shib"
+  },
+  {
+    "word": "thim",
+    "type": "alien",
+    "unlock_week": "p3_w3",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "th",
+      "i",
+      "m"
+    ],
+    "kokoro_ipa": "θˈɪm",
+    "sound_buttons": [
+      "dash",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_thim"
+  },
+  {
+    "word": "zang",
+    "type": "alien",
+    "unlock_week": "p3_w3",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "z",
+      "a",
+      "ng"
+    ],
+    "kokoro_ipa": "zˈaŋ",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_zang"
+  },
+  {
+    "word": "shong",
+    "type": "alien",
+    "unlock_week": "p3_w3",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "sh",
+      "o",
+      "ng"
+    ],
+    "kokoro_ipa": "ʃˈɒŋ",
+    "sound_buttons": [
+      "dash",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_shong"
+  },
+  {
+    "word": "chath",
+    "type": "alien",
+    "unlock_week": "p3_w3",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "ch",
+      "a",
+      "th"
+    ],
+    "kokoro_ipa": "tʃˈaθ",
+    "sound_buttons": [
+      "dash",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_chath"
+  },
+  {
+    "word": "foad",
+    "type": "alien",
+    "unlock_week": "p3_w4",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "f",
+      "oa",
+      "d"
+    ],
+    "kokoro_ipa": "fˈəʊd",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_foad"
+  },
+  {
+    "word": "daim",
+    "type": "alien",
+    "unlock_week": "p3_w4",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "d",
+      "ai",
+      "m"
+    ],
+    "kokoro_ipa": "dˈeɪm",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_daim"
+  },
+  {
+    "word": "teeb",
+    "type": "alien",
+    "unlock_week": "p3_w4",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "t",
+      "ee",
+      "b"
+    ],
+    "kokoro_ipa": "tˈiːb",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_teeb"
+  },
+  {
+    "word": "vigh",
+    "type": "alien",
+    "unlock_week": "p3_w4",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "v",
+      "igh"
+    ],
+    "kokoro_ipa": "vˈaɪ",
+    "sound_buttons": [
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_vigh"
+  },
+  {
+    "word": "bain",
+    "type": "alien",
+    "unlock_week": "p3_w4",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "b",
+      "ai",
+      "n"
+    ],
+    "kokoro_ipa": "bˈeɪn",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_bain"
+  },
+  {
+    "word": "noat",
+    "type": "alien",
+    "unlock_week": "p3_w4",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "n",
+      "oa",
+      "t"
+    ],
+    "kokoro_ipa": "nˈəʊt",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_noat"
+  },
+  {
+    "word": "zoon",
+    "type": "alien",
+    "unlock_week": "p3_w5",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "z",
+      "oo",
+      "n"
+    ],
+    "kokoro_ipa": "zˈuːn",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_zoon"
+  },
+  {
+    "word": "karp",
+    "type": "alien",
+    "unlock_week": "p3_w5",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "k",
+      "ar",
+      "p"
+    ],
+    "kokoro_ipa": "kˈɑːp",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_karp"
+  },
+  {
+    "word": "yorn",
+    "type": "alien",
+    "unlock_week": "p3_w5",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "y",
+      "or",
+      "n"
+    ],
+    "kokoro_ipa": "jˈɔːn",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_yorn"
+  },
+  {
+    "word": "chur",
+    "type": "alien",
+    "unlock_week": "p3_w5",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "ch",
+      "ur"
+    ],
+    "kokoro_ipa": "tʃˈɜː",
+    "sound_buttons": [
+      "dash",
+      "dash"
+    ],
+    "audio_key": "alien_chur"
+  },
+  {
+    "word": "boop",
+    "type": "alien",
+    "unlock_week": "p3_w5",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "b",
+      "oo",
+      "p"
+    ],
+    "kokoro_ipa": "bˈuːp",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_boop"
+  },
+  {
+    "word": "garm",
+    "type": "alien",
+    "unlock_week": "p3_w5",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "g",
+      "ar",
+      "m"
+    ],
+    "kokoro_ipa": "ɡˈɑːm",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_garm"
+  },
+  {
+    "word": "forp",
+    "type": "alien",
+    "unlock_week": "p3_w5",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "f",
+      "or",
+      "p"
+    ],
+    "kokoro_ipa": "fˈɔːp",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_forp"
+  },
+  {
+    "word": "nurt",
+    "type": "alien",
+    "unlock_week": "p3_w5",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "n",
+      "ur",
+      "t"
+    ],
+    "kokoro_ipa": "nˈɜːt",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_nurt"
+  },
+  {
+    "word": "vowm",
+    "type": "alien",
+    "unlock_week": "p3_w6",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "v",
+      "ow",
+      "m"
+    ],
+    "kokoro_ipa": "vˈaʊm",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_vowm"
+  },
+  {
+    "word": "zoi",
+    "type": "alien",
+    "unlock_week": "p3_w6",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "z",
+      "oi"
+    ],
+    "kokoro_ipa": "zˈɔɪ",
+    "sound_buttons": [
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_zoi"
+  },
+  {
+    "word": "zear",
+    "type": "alien",
+    "unlock_week": "p3_w6",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "z",
+      "ear"
+    ],
+    "kokoro_ipa": "zˈiə",
+    "sound_buttons": [
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_zear"
+  },
+  {
+    "word": "bair",
+    "type": "alien",
+    "unlock_week": "p3_w6",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "b",
+      "air"
+    ],
+    "kokoro_ipa": "bˈeə",
+    "sound_buttons": [
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_bair"
+  },
+  {
+    "word": "jow",
+    "type": "alien",
+    "unlock_week": "p3_w6",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "j",
+      "ow"
+    ],
+    "kokoro_ipa": "dʒˈaʊ",
+    "sound_buttons": [
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_jow"
+  },
+  {
+    "word": "poil",
+    "type": "alien",
+    "unlock_week": "p3_w6",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "p",
+      "oi",
+      "l"
+    ],
+    "kokoro_ipa": "pˈɔɪl",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_poil"
+  },
+  {
+    "word": "jure",
+    "type": "alien",
+    "unlock_week": "p3_w7",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "j",
+      "ure"
+    ],
+    "kokoro_ipa": "dʒˈʊə",
+    "sound_buttons": [
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_jure"
+  },
+  {
+    "word": "vure",
+    "type": "alien",
+    "unlock_week": "p3_w7",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "v",
+      "ure"
+    ],
+    "kokoro_ipa": "vjˈʊə",
+    "sound_buttons": [
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_vure"
+  },
+  {
+    "word": "zure",
+    "type": "alien",
+    "unlock_week": "p3_w7",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "z",
+      "ure"
+    ],
+    "kokoro_ipa": "zjˈʊə",
+    "sound_buttons": [
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_zure"
+  },
+  {
+    "word": "feper",
+    "type": "alien",
+    "unlock_week": "p3_w7",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "f",
+      "e",
+      "p",
+      "er"
+    ],
+    "kokoro_ipa": "fˈɛpə",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_feper"
+  },
+  {
+    "word": "nermer",
+    "type": "alien",
+    "unlock_week": "p3_w7",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "n",
+      "er",
+      "m",
+      "er"
+    ],
+    "kokoro_ipa": "nˈɜːmə",
+    "sound_buttons": [
+      "dot",
+      "dash",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_nermer"
+  },
+  {
+    "word": "gure",
+    "type": "alien",
+    "unlock_week": "p3_w7",
+    "unlock_phase": 3,
+    "gpc_segments": [
+      "g",
+      "ure"
+    ],
+    "kokoro_ipa": "ɡjˈʊə",
+    "sound_buttons": [
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_gure"
+  },
+  {
+    "word": "vemp",
+    "type": "alien",
+    "unlock_week": "p4_w1",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "v",
+      "e",
+      "m",
+      "p"
+    ],
+    "kokoro_ipa": "vˈɛmp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_vemp"
+  },
+  {
+    "word": "fust",
+    "type": "alien",
+    "unlock_week": "p4_w1",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "f",
+      "u",
+      "s",
+      "t"
+    ],
+    "kokoro_ipa": "fˈʌst",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_fust"
+  },
+  {
+    "word": "demp",
+    "type": "alien",
+    "unlock_week": "p4_w1",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "d",
+      "e",
+      "m",
+      "p"
+    ],
+    "kokoro_ipa": "dˈɛmp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_demp"
+  },
+  {
+    "word": "gult",
+    "type": "alien",
+    "unlock_week": "p4_w1",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "g",
+      "u",
+      "l",
+      "t"
+    ],
+    "kokoro_ipa": "ɡˈʌlt",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_gult"
+  },
+  {
+    "word": "nisp",
+    "type": "alien",
+    "unlock_week": "p4_w1",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "n",
+      "i",
+      "s",
+      "p"
+    ],
+    "kokoro_ipa": "nˈɪsp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_nisp"
+  },
+  {
+    "word": "bant",
+    "type": "alien",
+    "unlock_week": "p4_w1",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "b",
+      "a",
+      "n",
+      "t"
+    ],
+    "kokoro_ipa": "bˈant",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_bant"
+  },
+  {
+    "word": "blim",
+    "type": "alien",
+    "unlock_week": "p4_w2",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "b",
+      "l",
+      "i",
+      "m"
+    ],
+    "kokoro_ipa": "blˈɪm",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_blim"
+  },
+  {
+    "word": "gron",
+    "type": "alien",
+    "unlock_week": "p4_w2",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "g",
+      "r",
+      "o",
+      "n"
+    ],
+    "kokoro_ipa": "ɡɹˈɒn",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_gron"
+  },
+  {
+    "word": "plip",
+    "type": "alien",
+    "unlock_week": "p4_w2",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "p",
+      "l",
+      "i",
+      "p"
+    ],
+    "kokoro_ipa": "plˈɪp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_plip"
+  },
+  {
+    "word": "crin",
+    "type": "alien",
+    "unlock_week": "p4_w2",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "c",
+      "r",
+      "i",
+      "n"
+    ],
+    "kokoro_ipa": "kɹˈɪn",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_crin"
+  },
+  {
+    "word": "trup",
+    "type": "alien",
+    "unlock_week": "p4_w2",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "t",
+      "r",
+      "u",
+      "p"
+    ],
+    "kokoro_ipa": "tɹˈʌp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_trup"
+  },
+  {
+    "word": "slig",
+    "type": "alien",
+    "unlock_week": "p4_w2",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "s",
+      "l",
+      "i",
+      "g"
+    ],
+    "kokoro_ipa": "slˈɪɡ",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_slig"
+  },
+  {
+    "word": "shrop",
+    "type": "alien",
+    "unlock_week": "p4_w3",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "sh",
+      "r",
+      "o",
+      "p"
+    ],
+    "kokoro_ipa": "ʃɹˈɒp",
+    "sound_buttons": [
+      "dash",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_shrop"
+  },
+  {
+    "word": "chail",
+    "type": "alien",
+    "unlock_week": "p4_w3",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "ch",
+      "ai",
+      "l"
+    ],
+    "kokoro_ipa": "tʃˈeɪl",
+    "sound_buttons": [
+      "dash",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_chail"
+  },
+  {
+    "word": "ploat",
+    "type": "alien",
+    "unlock_week": "p4_w3",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "p",
+      "l",
+      "oa",
+      "t"
+    ],
+    "kokoro_ipa": "plˈəʊt",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_ploat"
+  },
+  {
+    "word": "greem",
+    "type": "alien",
+    "unlock_week": "p4_w3",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "g",
+      "r",
+      "ee",
+      "m"
+    ],
+    "kokoro_ipa": "ɡɹˈiːm",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_greem"
+  },
+  {
+    "word": "spork",
+    "type": "alien",
+    "unlock_week": "p4_w3",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "s",
+      "p",
+      "or",
+      "k"
+    ],
+    "kokoro_ipa": "spˈɔːk",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash",
+      "dot"
+    ],
+    "audio_key": "alien_spork"
+  },
+  {
+    "word": "clur",
+    "type": "alien",
+    "unlock_week": "p4_w3",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "c",
+      "l",
+      "ur"
+    ],
+    "kokoro_ipa": "klˈɜː",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dash"
+    ],
+    "audio_key": "alien_clur"
+  },
+  {
+    "word": "strim",
+    "type": "alien",
+    "unlock_week": "p4_w4",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "s",
+      "t",
+      "r",
+      "i",
+      "m"
+    ],
+    "kokoro_ipa": "stɹˈɪm",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_strim"
+  },
+  {
+    "word": "splond",
+    "type": "alien",
+    "unlock_week": "p4_w4",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "s",
+      "p",
+      "l",
+      "o",
+      "n",
+      "d"
+    ],
+    "kokoro_ipa": "splˈɒnd",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_splond"
+  },
+  {
+    "word": "strup",
+    "type": "alien",
+    "unlock_week": "p4_w4",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "s",
+      "t",
+      "r",
+      "u",
+      "p"
+    ],
+    "kokoro_ipa": "stɹˈʌp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_strup"
+  },
+  {
+    "word": "sprend",
+    "type": "alien",
+    "unlock_week": "p4_w4",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "s",
+      "p",
+      "r",
+      "e",
+      "n",
+      "d"
+    ],
+    "kokoro_ipa": "spɹˈɛnd",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_sprend"
+  },
+  {
+    "word": "flust",
+    "type": "alien",
+    "unlock_week": "p4_w4",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "f",
+      "l",
+      "u",
+      "s",
+      "t"
+    ],
+    "kokoro_ipa": "flˈʌst",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_flust"
+  },
+  {
+    "word": "trimp",
+    "type": "alien",
+    "unlock_week": "p4_w4",
+    "unlock_phase": 4,
+    "gpc_segments": [
+      "t",
+      "r",
+      "i",
+      "m",
+      "p"
+    ],
+    "kokoro_ipa": "tɹˈɪmp",
+    "sound_buttons": [
+      "dot",
+      "dot",
+      "dot",
+      "dot",
+      "dot"
+    ],
+    "audio_key": "alien_trimp"
+  }
+]

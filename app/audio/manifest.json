@@ -1,0 +1,76 @@
+{
+  "voices": [
+    {
+      "id": "uk_human",
+      "label": "UK Teacher (Real Human Voice)",
+      "region": "UK",
+      "edge_voice": "buzzphonics-human",
+      "phonemes_only": true,
+      "word_fallback": "bf_emma"
+    },
+    {
+      "id": "bf_emma",
+      "label": "UK Voice 1 (Female \u00b7 Sonia)",
+      "region": "UK",
+      "edge_voice": "en-GB-SoniaNeural"
+    },
+    {
+      "id": "bf_alice",
+      "label": "UK Voice 2 (Female \u00b7 Maisie)",
+      "region": "UK",
+      "edge_voice": "en-GB-MaisieNeural"
+    },
+    {
+      "id": "bm_george",
+      "label": "UK Voice 3 (Male \u00b7 Ryan)",
+      "region": "UK",
+      "edge_voice": "en-GB-RyanNeural"
+    },
+    {
+      "id": "bm_daniel",
+      "label": "UK Voice 4 (Male \u00b7 Thomas)",
+      "region": "UK",
+      "edge_voice": "en-GB-ThomasNeural"
+    },
+    {
+      "id": "us_jenny",
+      "label": "US Voice 1 (American Female \u00b7 Jenny)",
+      "region": "US",
+      "edge_voice": "en-US-JennyNeural"
+    },
+    {
+      "id": "us_guy",
+      "label": "US Voice 2 (American Male \u00b7 Guy)",
+      "region": "US",
+      "edge_voice": "en-US-GuyNeural"
+    },
+    {
+      "id": "au_natasha",
+      "label": "AU Voice (Australian \u00b7 Natasha)",
+      "region": "AU",
+      "edge_voice": "en-AU-NatashaNeural"
+    }
+  ],
+  "active_voices": [
+    "uk_human",
+    "bf_emma",
+    "bf_alice",
+    "bm_george",
+    "bm_daniel",
+    "us_jenny",
+    "us_guy",
+    "au_natasha"
+  ],
+  "neural_voices": [
+    "bf_emma",
+    "bf_alice",
+    "bm_george",
+    "bm_daniel",
+    "us_jenny",
+    "us_guy",
+    "au_natasha"
+  ],
+  "total_items_per_voice": 664,
+  "bitrate_kbps": 96,
+  "phoneme_bitrate_kbps": 128
+}

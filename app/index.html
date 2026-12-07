@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Phonics UK" />
+  <meta name="theme-color" content="#FF7A59" />
+  <title>Reception Phonics Explorer · UK ULS</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="apple-touch-icon" href="/icon.svg" />
+  <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Slim Single-Row iPad Header (Child-Focused, Zero Clutter) -->
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-badge" aria-hidden="true">🦊</span>
+        <h1>Phonics</h1>
+        <button id="activeWeekBadge" class="week-chip-btn" type="button" title="Open Parent Settings to change week or scope">
+          📚 P3 · W4
+        </button>
+        <button id="dailyDrillBtn" class="week-chip-btn daily-drill-pill" type="button" title="Start structured 5-Min Daily Phonics Drill">
+          🎯 5m Drill
+        </button>
+      </div>
+
+      <div class="controls-bar">
+        <div class="streak-pill" id="starCounter" aria-live="polite">⭐ 0</div>
+        <button id="soundTestBtn" class="btn-sound-pill" type="button" title="Tap to test or unlock iPad sound">
+          🔊
+        </button>
+        <button id="parentToggleBtn" class="btn-parent" type="button" aria-expanded="false">
+          ⚙️ Parent
+        </button>
+      </div>
+    </header>
+
+    <!-- Single-Row Compact Touch Navigation Tabs -->
+    <nav class="mode-tabs" role="tablist" aria-label="Learning Modes">
+      <button class="mode-tab active" data-mode="sounds" role="tab" aria-selected="true">
+        <span class="tab-emoji">🔊</span><span>Sounds</span>
+      </button>
+      <button class="mode-tab" data-mode="blend" role="tab" aria-selected="false">
+        <span class="tab-emoji">🚂</span><span>Blend</span>
+      </button>
+      <button class="mode-tab" data-mode="build" role="tab" aria-selected="false">
+        <span class="tab-emoji">🧱</span><span>Build</span>
+      </button>
+      <button class="mode-tab" data-mode="pairs" role="tab" aria-selected="false">
+        <span class="tab-emoji">👂</span><span>Ear</span>
+      </button>
+      <button class="mode-tab" data-mode="aliens" role="tab" aria-selected="false">
+        <span class="tab-emoji">👾</span><span>Aliens</span>
+      </button>
+      <button class="mode-tab" data-mode="tricky" role="tab" aria-selected="false">
+        <span class="tab-emoji">⭐</span><span>Tricky</span>
+      </button>
+      <button class="mode-tab" data-mode="write" role="tab" aria-selected="false">
+        <span class="tab-emoji">✍️</span><span>Write</span>
+      </button>
+    </nav>
+
+    <!-- Dynamic One-Screen Workspace Canvas -->
+    <main id="stage" class="stage" tabindex="-1"></main>
+
+    <!-- Concise 1-Line Chinese Parent Micro-Guide (Toggleable in Parent Drawer) -->
+    <div id="parentMicroTip" class="parent-micro-tip" aria-live="polite"></div>
+
+    <!-- Parent Settings, Mandarin Coaching & Audio Studio Drawer -->
+    <aside id="parentDrawer" class="parent-drawer hidden" aria-hidden="true">
+      <div class="drawer-header">
+        <h2>家长设置与指导 · Parent Co-Pilot</h2>
+        <button id="closeDrawerBtn" class="btn-icon" type="button" aria-label="Close Parent Guide">✕</button>
+      </div>
+      <div class="drawer-settings-bar">
+        <label class="control-pill" title="Choose Phase or Week">
+          <span class="ctrl-icon">📚</span>
+          <select id="weekSelector" aria-label="Select Phase or Week"></select>
+        </label>
+        <label class="control-pill" title="Scope Mode">
+          <span class="ctrl-icon">🎯</span>
+          <select id="scopeSelector" aria-label="Select Practice Scope">
+            <option value="cumulative">Up to Week (Cumulative)</option>
+            <option value="week_only">This Week Only</option>
+            <option value="phase_all">Whole Selected Phase</option>
+            <option value="all_phases">All Phases (2–4)</option>
+          </select>
+        </label>
+        <label class="control-pill" title="Choose Accent & Speaker">
+          <span class="ctrl-icon">🗣️</span>
+          <select id="voiceSelector" aria-label="Select English Voice">
+            <optgroup label="UK Reception (Real + Neural 1–4 · Recommended)">
+              <option value="bf_emma">UK Voice 1 (Female)</option>
+              <option value="bf_alice">UK Voice 2 (Female)</option>
+              <option value="bm_george">UK Voice 3 (Male)</option>
+              <option value="bm_daniel">UK Voice 4 (Male)</option>
+              <option value="uk_human">UK Teacher (Real Human Voice)</option>
+            </optgroup>
+            <optgroup label="US &amp; Global Accents">
+              <option value="us_jenny">US Voice 1 (American Female)</option>
+              <option value="us_guy">US Voice 2 (American Male)</option>
+              <option value="au_natasha">AU Voice (Australian Female)</option>
+            </optgroup>
+            <optgroup label="Auto-Mix Rotation">
+              <option value="mix">Auto-Mix UK (1–4)</option>
+              <option value="mix_global">Auto-Mix Global (UK+US+AU)</option>
+            </optgroup>
+          </select>
+        </label>
+      </div>
+      <div id="parentDrawerBody" class="drawer-body"></div>
+    </aside>
+    <div id="drawerBackdrop" class="drawer-backdrop hidden"></div>
+  </div>
+
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>

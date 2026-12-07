@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="56" fill="#FF7A59"/>
+  <circle cx="128" cy="116" r="74" fill="#FFFBF2"/>
+  <path d="M84 128c14 26 74 26 88 0" fill="none" stroke="#1E293B" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="100" cy="96" r="10" fill="#1E293B"/>
+  <circle cx="156" cy="96" r="10" fill="#1E293B"/>
+  <text x="128" y="226" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="42" fill="#FFFBF2">sh · ai</text>
+</svg>

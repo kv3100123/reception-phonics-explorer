@@ -1,0 +1,512 @@
+[
+  {
+    "id": "mp_v_w_1",
+    "category": "v_vs_w",
+    "unlock_week": "p3_w1",
+    "title": "/v/ vs /w/ (Lip-Teeth Buzz vs Round Lips)",
+    "zh_note": "中文无 /v/ 音：van 必须上齿轻咬下唇震动，wan 双唇收圆。",
+    "left": {
+      "word": "van",
+      "ipa": "vˈan",
+      "emoji": "🚐"
+    },
+    "right": {
+      "word": "wan",
+      "ipa": "wˈan",
+      "emoji": "😶"
+    }
+  },
+  {
+    "id": "mp_v_w_2",
+    "category": "v_vs_w",
+    "unlock_week": "p3_w1",
+    "title": "/v/ vs /w/ (vet vs wet)",
+    "zh_note": "听清开头气流摩擦震动 (vet) 还是圆唇滑音 (wet)。",
+    "left": {
+      "word": "vet",
+      "ipa": "vˈɛt",
+      "emoji": "🩺"
+    },
+    "right": {
+      "word": "wet",
+      "ipa": "wˈɛt",
+      "emoji": "💦"
+    }
+  },
+  {
+    "id": "mp_r_l_1",
+    "category": "r_vs_l",
+    "unlock_week": "p2_w6",
+    "title": "/r/ vs /l/ (rip vs lip)",
+    "zh_note": "r 舌尖悬空微卷不碰牙龈；l 舌尖明确顶住上牙龈！",
+    "left": {
+      "word": "rip",
+      "ipa": "ɹˈɪp",
+      "emoji": "📄"
+    },
+    "right": {
+      "word": "lip",
+      "ipa": "lˈɪp",
+      "emoji": "👄"
+    }
+  },
+  {
+    "id": "mp_r_l_2",
+    "category": "r_vs_l",
+    "unlock_week": "p2_w6",
+    "title": "/r/ vs /l/ (red vs led)",
+    "zh_note": "对比开头舌位：red 舌尖悬空，led 舌尖抵齿龈。",
+    "left": {
+      "word": "red",
+      "ipa": "ɹˈɛd",
+      "emoji": "🔴"
+    },
+    "right": {
+      "word": "led",
+      "ipa": "lˈɛd",
+      "emoji": "💡"
+    }
+  },
+  {
+    "id": "mp_r_l_3",
+    "category": "r_vs_l",
+    "unlock_week": "p2_w6",
+    "title": "/r/ vs /l/ (rock vs lock)",
+    "zh_note": "关注圆唇前不要把 r 发成 '日'。",
+    "left": {
+      "word": "rock",
+      "ipa": "ɹˈɒk",
+      "emoji": "🪨"
+    },
+    "right": {
+      "word": "lock",
+      "ipa": "lˈɒk",
+      "emoji": "🔒"
+    }
+  },
+  {
+    "id": "mp_th_f_1",
+    "category": "th_vs_f",
+    "unlock_week": "p3_w3",
+    "title": "/θ/ vs /f/ (thin vs fin)",
+    "zh_note": "thin 舌尖伸出上下门牙间吹气；fin 上牙轻咬下唇吹气。",
+    "left": {
+      "word": "thin",
+      "ipa": "θˈɪn",
+      "emoji": "📏"
+    },
+    "right": {
+      "word": "fin",
+      "ipa": "fˈɪn",
+      "emoji": "🦈"
+    }
+  },
+  {
+    "id": "mp_th_s_1",
+    "category": "th_vs_s",
+    "unlock_week": "p3_w3",
+    "title": "/θ/ vs /s/ (thick vs sick)",
+    "zh_note": "防止把 th 替换成 s！thick 舌尖必须露出来。",
+    "left": {
+      "word": "thick",
+      "ipa": "θˈɪk",
+      "emoji": "📚"
+    },
+    "right": {
+      "word": "sick",
+      "ipa": "sˈɪk",
+      "emoji": "🤒"
+    }
+  },
+  {
+    "id": "mp_ch_sh_1",
+    "category": "ch_vs_sh",
+    "unlock_week": "p3_w3",
+    "title": "/tʃ/ vs /ʃ/ (chip vs ship)",
+    "zh_note": "chip 短促爆破 (bouncy)；ship 持续吹气嘘声 (stretchy)。",
+    "left": {
+      "word": "chip",
+      "ipa": "tʃˈɪp",
+      "emoji": "🍟"
+    },
+    "right": {
+      "word": "ship",
+      "ipa": "ʃˈɪp",
+      "emoji": "🚢"
+    }
+  },
+  {
+    "id": "mp_i_ee_1",
+    "category": "short_i_vs_ee",
+    "unlock_week": "p3_w4",
+    "title": "Short /ɪ/ vs Long /iː/ (ship vs sheep)",
+    "zh_note": "中文没有短 /ɪ/：ship 要短促放松，sheep 嘴角拉平拖长。",
+    "left": {
+      "word": "ship",
+      "ipa": "ʃˈɪp",
+      "emoji": "🚢"
+    },
+    "right": {
+      "word": "sheep",
+      "ipa": "ʃˈiːp",
+      "emoji": "🐑"
+    }
+  },
+  {
+    "id": "mp_i_ee_2",
+    "category": "short_i_vs_ee",
+    "unlock_week": "p3_w4",
+    "title": "Short /ɪ/ vs Long /iː/ (fit vs feet)",
+    "zh_note": "用手指比划音长短：fit 一拍短停，feet 拉长两拍。",
+    "left": {
+      "word": "fit",
+      "ipa": "fˈɪt",
+      "emoji": "🏋️"
+    },
+    "right": {
+      "word": "feet",
+      "ipa": "fˈiːt",
+      "emoji": "🦶"
+    }
+  },
+  {
+    "id": "mp_a_u_1",
+    "category": "a_vs_u",
+    "unlock_week": "p2_w4",
+    "title": "Short /æ/ vs /ʌ/ (cap vs cup)",
+    "zh_note": "cap 嘴张扁靠前；cup 口腔放松央元音。",
+    "left": {
+      "word": "cap",
+      "ipa": "kˈap",
+      "emoji": "🧢"
+    },
+    "right": {
+      "word": "cup",
+      "ipa": "kˈʌp",
+      "emoji": "☕"
+    }
+  },
+  {
+    "id": "mp_a_u_2",
+    "category": "a_vs_u",
+    "unlock_week": "p2_w5",
+    "title": "Short /æ/ vs /ʌ/ (bat vs but)",
+    "zh_note": "听清中间元音开口方向的变化。",
+    "left": {
+      "word": "bat",
+      "ipa": "bˈat",
+      "emoji": "🦇"
+    },
+    "right": {
+      "word": "but",
+      "ipa": "bˈʌt",
+      "emoji": "👉"
+    }
+  },
+  {
+    "id": "mp_oo_1",
+    "category": "oo_short_vs_long",
+    "unlock_week": "p3_w5",
+    "title": "Short /ʊ/ vs Long /uː/ (foot vs food)",
+    "zh_note": "同样拼写 oo：foot 短促微圆，food 拉长收紧圆唇。",
+    "left": {
+      "word": "foot",
+      "ipa": "fˈʊt",
+      "emoji": "🦶"
+    },
+    "right": {
+      "word": "food",
+      "ipa": "fˈuːd",
+      "emoji": "🍽️"
+    }
+  },
+  {
+    "id": "mp_final_1",
+    "category": "final_stop",
+    "unlock_week": "p2_w3",
+    "title": "Final Stop /t/ vs /p/ (cat vs cap)",
+    "zh_note": "专门训练词尾辅音不丢音！听清末尾是舌尖 /t/ 还是双唇 /p/。",
+    "left": {
+      "word": "cat",
+      "ipa": "kˈat",
+      "emoji": "🐱"
+    },
+    "right": {
+      "word": "cap",
+      "ipa": "kˈap",
+      "emoji": "🧢"
+    }
+  },
+  {
+    "id": "mp_final_2",
+    "category": "final_stop",
+    "unlock_week": "p2_w5",
+    "title": "Final Stop /d/ vs /g/ (bad vs bag)",
+    "zh_note": "词尾浊塞音都要发完整，不能只读成 'ba'。",
+    "left": {
+      "word": "bad",
+      "ipa": "bˈad",
+      "emoji": "👎"
+    },
+    "right": {
+      "word": "bag",
+      "ipa": "bˈaɡ",
+      "emoji": "👜"
+    }
+  },
+  {
+    "id": "mp_s_p_1",
+    "category": "initial_s_vs_p",
+    "unlock_week": "p2_w1",
+    "title": "Initial /s/ vs /p/ (sat vs pat)",
+    "zh_note": "第一周核心对比：sat 开头是持续嘶声 /s/，pat 开头是双唇轻爆破 /p/。",
+    "left": {
+      "word": "sat",
+      "ipa": "sˈat",
+      "emoji": "🪑"
+    },
+    "right": {
+      "word": "pat",
+      "ipa": "pˈat",
+      "emoji": "👋"
+    }
+  },
+  {
+    "id": "mp_t_p_1",
+    "category": "initial_t_vs_p",
+    "unlock_week": "p2_w1",
+    "title": "Order & Place /t/ vs /p/ (tap vs pat)",
+    "zh_note": "锻炼首尾音素顺序感知：听清开头是舌尖 /t/ (tap) 还是双唇 /p/ (pat)。",
+    "left": {
+      "word": "tap",
+      "ipa": "tˈap",
+      "emoji": "🚰"
+    },
+    "right": {
+      "word": "pat",
+      "ipa": "pˈat",
+      "emoji": "👋"
+    }
+  },
+  {
+    "id": "mp_i_a_1",
+    "category": "short_i_vs_a",
+    "unlock_week": "p2_w2",
+    "title": "Short /ɪ/ vs /æ/ (pin vs pan)",
+    "zh_note": "短元音开口度对比：pin 微扁短促 (/ɪ/)，pan 张大嘴巴 (/æ/)。",
+    "left": {
+      "word": "pin",
+      "ipa": "pˈɪn",
+      "emoji": "📌"
+    },
+    "right": {
+      "word": "pan",
+      "ipa": "pˈan",
+      "emoji": "🍳"
+    }
+  },
+  {
+    "id": "mp_final_n_p",
+    "category": "final_stop",
+    "unlock_week": "p2_w2",
+    "title": "Final /n/ vs /p/ (man vs map)",
+    "zh_note": "词尾鼻音与塞音对比：man 舌尖抵上齿龈鼻腔共鸣，map 双唇闭合轻弹。",
+    "left": {
+      "word": "man",
+      "ipa": "mˈan",
+      "emoji": "👨"
+    },
+    "right": {
+      "word": "map",
+      "ipa": "mˈap",
+      "emoji": "🗺️"
+    }
+  },
+  {
+    "id": "mp_final_d_t",
+    "category": "final_stop",
+    "unlock_week": "p2_w3",
+    "title": "Final /d/ vs /t/ (kid vs kit)",
+    "zh_note": "词尾清浊塞音对比：kid 词尾声带轻振 (/d/)，kit 词尾纯气流轻弹 (/t/)。",
+    "left": {
+      "word": "kid",
+      "ipa": "kˈɪd",
+      "emoji": "🧒"
+    },
+    "right": {
+      "word": "kit",
+      "ipa": "kˈɪt",
+      "emoji": "🧰"
+    }
+  },
+  {
+    "id": "mp_a_e_1",
+    "category": "a_vs_e",
+    "unlock_week": "p2_w4",
+    "title": "Short /æ/ vs /ɛ/ (pan vs pen)",
+    "zh_note": "中国孩子极易混淆的短元音：pan 下巴张大，pen 半开嘴角微收。",
+    "left": {
+      "word": "pan",
+      "ipa": "pˈan",
+      "emoji": "🍳"
+    },
+    "right": {
+      "word": "pen",
+      "ipa": "pˈɛn",
+      "emoji": "🖊️"
+    }
+  },
+  {
+    "id": "mp_i_e_1",
+    "category": "i_vs_e",
+    "unlock_week": "p2_w4",
+    "title": "Short /ɪ/ vs /ɛ/ (tin vs ten)",
+    "zh_note": "短 /ɪ/ 与短 /ɛ/ 对比：tin 舌位更高，ten 开口稍大。",
+    "left": {
+      "word": "tin",
+      "ipa": "tˈɪn",
+      "emoji": "🥫"
+    },
+    "right": {
+      "word": "ten",
+      "ipa": "tˈɛn",
+      "emoji": "🔟"
+    }
+  },
+  {
+    "id": "mp_final_g_k",
+    "category": "final_stop",
+    "unlock_week": "p2_w4",
+    "title": "Final /g/ vs /k/ (pig vs pick)",
+    "zh_note": "词尾软腭塞音对比：pig 词尾带微弱声带震动，pick 词尾轻巧无声爆破。",
+    "left": {
+      "word": "pig",
+      "ipa": "pˈɪɡ",
+      "emoji": "🐷"
+    },
+    "right": {
+      "word": "pick",
+      "ipa": "pˈɪk",
+      "emoji": "🍓"
+    }
+  },
+  {
+    "id": "mp_s_z_1",
+    "category": "s_vs_z",
+    "unlock_week": "p3_w2",
+    "title": "Voiceless /s/ vs Voiced /z/ (sip vs zip)",
+    "zh_note": "清浊齿龈擦音对比：sip 纯气流嘶声，zip 声带像小蜜蜂一样震动。",
+    "left": {
+      "word": "sip",
+      "ipa": "sˈɪp",
+      "emoji": "🥤"
+    },
+    "right": {
+      "word": "zip",
+      "ipa": "zˈɪp",
+      "emoji": "🤐"
+    }
+  },
+  {
+    "id": "mp_s_z_2",
+    "category": "s_vs_z",
+    "unlock_week": "p3_w2",
+    "title": "Final /s/ vs /z/ (bus vs buzz)",
+    "zh_note": "词尾清浊对比：bus 结尾是清音 /s/，buzz 结尾声带持续震动 /z/。",
+    "left": {
+      "word": "bus",
+      "ipa": "bˈʌs",
+      "emoji": "🚌"
+    },
+    "right": {
+      "word": "buzz",
+      "ipa": "bˈʌz",
+      "emoji": "🐝"
+    }
+  },
+  {
+    "id": "mp_ch_sh_2",
+    "category": "ch_vs_sh",
+    "unlock_week": "p3_w3",
+    "title": "/tʃ/ vs /ʃ/ (chop vs shop)",
+    "zh_note": "chop 有清晰的舌叶阻塞释放 (/tʃ/)；shop 是连续柔和的嘘声 (/ʃ/)。",
+    "left": {
+      "word": "chop",
+      "ipa": "tʃˈɒp",
+      "emoji": "🪓"
+    },
+    "right": {
+      "word": "shop",
+      "ipa": "ʃˈɒp",
+      "emoji": "🛒"
+    }
+  },
+  {
+    "id": "mp_th_s_2",
+    "category": "th_vs_s",
+    "unlock_week": "p3_w3",
+    "title": "Final /θ/ vs /s/ (moth vs moss)",
+    "zh_note": "词尾咬舌音对比：moth 结尾舌尖轻触门牙间，moss 结尾舌尖在牙后。",
+    "left": {
+      "word": "moth",
+      "ipa": "mˈɒθ",
+      "emoji": "🦋"
+    },
+    "right": {
+      "word": "moss",
+      "ipa": "mˈɒs",
+      "emoji": "🌿"
+    }
+  },
+  {
+    "id": "mp_oo_2",
+    "category": "oo_short_vs_long",
+    "unlock_week": "p3_w5",
+    "title": "Short /ʊ/ vs Long /uː/ (book vs boot)",
+    "zh_note": "短 oo (/ʊ/) 与长 oo (/uː/) 及词尾塞音对比：book 短促，boot 圆唇拉长。",
+    "left": {
+      "word": "book",
+      "ipa": "bˈʊk",
+      "emoji": "📖"
+    },
+    "right": {
+      "word": "boot",
+      "ipa": "bˈuːt",
+      "emoji": "🥾"
+    }
+  },
+  {
+    "id": "mp_cluster_1",
+    "category": "cluster_vs_single",
+    "unlock_week": "p4_w1",
+    "title": "Final Cluster /nt/ vs /n/ (tent vs ten)",
+    "zh_note": "Phase 4 词尾辅音群训练：tent 在 /n/ 后必须清晰弹出 /t/！",
+    "left": {
+      "word": "tent",
+      "ipa": "tˈɛnt",
+      "emoji": "⛺"
+    },
+    "right": {
+      "word": "ten",
+      "ipa": "tˈɛn",
+      "emoji": "🔟"
+    }
+  },
+  {
+    "id": "mp_cluster_2",
+    "category": "cluster_vs_single",
+    "unlock_week": "p4_w2",
+    "title": "Initial Cluster /fr/ vs /f/ (frog vs fog)",
+    "zh_note": "Phase 4 词首辅音群训练：听清 frog 中 /f/ 后紧跟的卷舌滑音 /r/！",
+    "left": {
+      "word": "frog",
+      "ipa": "fɹˈɒɡ",
+      "emoji": "🐸"
+    },
+    "right": {
+      "word": "fog",
+      "ipa": "fˈɒɡ",
+      "emoji": "🌫️"
+    }
+  }
+]

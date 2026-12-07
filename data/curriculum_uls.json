@@ -1,0 +1,449 @@
+{
+  "programme": "Unlocking Letters and Sounds (DfE Validated SSP)",
+  "school_alignment": "UK Reception (Unlocking Letters and Sounds Phases 2–4)",
+  "year_group": "Reception (EYFS)",
+  "latest_school_week": "p3_w5",
+  "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+  "phases": [
+    {
+      "phase": 2,
+      "title": "Phase 2: First Letter Sounds & CVC Blending",
+      "term": "Autumn Term 1",
+      "description": "Learn 23 single/double-letter graphemes, oral blending, and reading/spelling VC and CVC words.",
+      "weeks": [
+        {
+          "id": "p2_w1",
+          "phase": 2,
+          "week": 1,
+          "label": "Phase 2 · Week 1",
+          "school_term": "Autumn Term 1",
+          "gpcs": [
+            "s",
+            "a",
+            "t",
+            "p"
+          ],
+          "cew_read": [],
+          "school_words": [
+            "at",
+            "sat",
+            "tap",
+            "pat"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Oral blending, VC (at) & first CVC (sat, tap, pat)"
+        },
+        {
+          "id": "p2_w2",
+          "phase": 2,
+          "week": 2,
+          "label": "Phase 2 · Week 2",
+          "school_term": "Autumn Term 1",
+          "gpcs": [
+            "i",
+            "n",
+            "m",
+            "d"
+          ],
+          "cew_read": [],
+          "school_words": [
+            "pin",
+            "sit",
+            "man",
+            "nap"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Continuant-first CVC blending (man, sit, pin, nap)"
+        },
+        {
+          "id": "p2_w3",
+          "phase": 2,
+          "week": 3,
+          "label": "Phase 2 · Week 3",
+          "school_term": "Autumn Term 1",
+          "gpcs": [
+            "g",
+            "o",
+            "c",
+            "k"
+          ],
+          "cew_read": [
+            "the"
+          ],
+          "school_words": [
+            "dog",
+            "cat",
+            "got",
+            "kid"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Hard /g/, short /ɒ/, /k/ spelt c and k"
+        },
+        {
+          "id": "p2_w4",
+          "phase": 2,
+          "week": 4,
+          "label": "Phase 2 · Week 4",
+          "school_term": "Autumn Term 1",
+          "gpcs": [
+            "ck",
+            "e",
+            "u",
+            "r"
+          ],
+          "cew_read": [
+            "to",
+            "into"
+          ],
+          "school_words": [
+            "duck",
+            "sock",
+            "red",
+            "run"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Digraph ck at word end; short e, u, and British /ɹ/"
+        },
+        {
+          "id": "p2_w5",
+          "phase": 2,
+          "week": 5,
+          "label": "Phase 2 · Week 5",
+          "school_term": "Autumn Term 1",
+          "gpcs": [
+            "h",
+            "b",
+            "f",
+            "ff"
+          ],
+          "cew_read": [
+            "no",
+            "I"
+          ],
+          "school_words": [
+            "hat",
+            "bed",
+            "fun",
+            "puff"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Breath /h/, voiced /b/, lip-teeth /f/ & final ff"
+        },
+        {
+          "id": "p2_w6",
+          "phase": 2,
+          "week": 6,
+          "label": "Phase 2 · Week 6",
+          "school_term": "Autumn Term 1",
+          "gpcs": [
+            "l",
+            "ll",
+            "ss"
+          ],
+          "cew_read": [
+            "go"
+          ],
+          "school_words": [
+            "leg",
+            "bell",
+            "kiss",
+            "hiss"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Clear /l/, double ll/ss at word end, plural -s"
+        }
+      ]
+    },
+    {
+      "phase": 3,
+      "title": "Phase 3: Remaining Consonants, Digraphs & Vowel Teams",
+      "term": "Autumn Term 2 – Spring Term",
+      "description": "Master j–qu, consonant digraphs (ch, sh, th, ng), and long vowel/r-controlled digraphs & trigraphs.",
+      "weeks": [
+        {
+          "id": "p3_w1",
+          "phase": 3,
+          "week": 1,
+          "label": "Phase 3 · Week 1",
+          "school_term": "Autumn Term 2",
+          "gpcs": [
+            "j",
+            "v",
+            "w",
+            "x"
+          ],
+          "cew_read": [
+            "me"
+          ],
+          "school_words": [
+            "jam",
+            "van",
+            "web",
+            "fox"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Lip-teeth buzz /v/ vs rounded /w/, /dʒ/, /ks/"
+        },
+        {
+          "id": "p3_w2",
+          "phase": 3,
+          "week": 2,
+          "label": "Phase 3 · Week 2",
+          "school_term": "Autumn Term 2",
+          "gpcs": [
+            "y",
+            "z",
+            "zz",
+            "qu"
+          ],
+          "cew_read": [
+            "we",
+            "be"
+          ],
+          "school_words": [
+            "yes",
+            "yak",
+            "yet",
+            "zip",
+            "zap",
+            "buzz",
+            "fizz",
+            "quit",
+            "quiz",
+            "quack"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Glide /j/, voiced /z/, digraph qu = /kw/"
+        },
+        {
+          "id": "p3_w3",
+          "phase": 3,
+          "week": 3,
+          "label": "Phase 3 · Week 3",
+          "school_term": "Autumn Term 2",
+          "gpcs": [
+            "ch",
+            "sh",
+            "th",
+            "ng"
+          ],
+          "cew_read": [
+            "he",
+            "she"
+          ],
+          "school_words": [
+            "chop",
+            "ship",
+            "thin",
+            "this",
+            "ring",
+            "king"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Consonant digraphs including BOTH unvoiced/voiced th & nasal ng"
+        },
+        {
+          "id": "p3_w4",
+          "phase": 3,
+          "week": 4,
+          "label": "Phase 3 · Week 4",
+          "school_term": "Autumn Term 2",
+          "gpcs": [
+            "ai",
+            "ee",
+            "igh",
+            "oa"
+          ],
+          "cew_read": [
+            "was",
+            "you"
+          ],
+          "school_words": [
+            "rain",
+            "tail",
+            "feet",
+            "sheep",
+            "high",
+            "light"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Long vowel teams (British /əʊ/ in oa, trigraph igh)"
+        },
+        {
+          "id": "p3_w5",
+          "phase": 3,
+          "week": 5,
+          "label": "Phase 3 · Week 5",
+          "school_term": "Autumn Term 2",
+          "gpcs": [
+            "oo",
+            "ar",
+            "or",
+            "ur"
+          ],
+          "cew_read": [
+            "they",
+            "all"
+          ],
+          "school_words": [
+            "moon",
+            "boom",
+            "book",
+            "cook",
+            "car",
+            "harp",
+            "fork",
+            "torn",
+            "curl",
+            "turn"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Long/short oo (moon/book) & British non-rhotic ar/or/ur"
+        },
+        {
+          "id": "p3_w6",
+          "phase": 3,
+          "week": 6,
+          "label": "Phase 3 · Week 6",
+          "school_term": "Autumn Term 2",
+          "gpcs": [
+            "ow",
+            "oi",
+            "ear",
+            "air"
+          ],
+          "cew_read": [
+            "are",
+            "my"
+          ],
+          "school_words": [
+            "owl",
+            "cow",
+            "coin",
+            "ear",
+            "hair"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Diphthongs ow (/aʊ/), oi, and trigraphs ear/air"
+        },
+        {
+          "id": "p3_w7",
+          "phase": 3,
+          "week": 7,
+          "label": "Phase 3 · Week 7",
+          "school_term": "Spring Term",
+          "gpcs": [
+            "ure",
+            "er"
+          ],
+          "cew_read": [
+            "her"
+          ],
+          "school_words": [
+            "cure",
+            "pure",
+            "river",
+            "farmer",
+            "singer"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Trigraph ure, unstressed/stressed er, & -ing words"
+        }
+      ]
+    },
+    {
+      "phase": 4,
+      "title": "Phase 4: Adjacent Consonants & Fluency Consolidation",
+      "term": "Summer Term",
+      "description": "No new GPCs. Master consonant blends (CVCC, CCVC, CCVCC) and two-syllable words without inserting extra vowels.",
+      "weeks": [
+        {
+          "id": "p4_w1",
+          "phase": 4,
+          "week": 1,
+          "label": "Phase 4 · Week 1 (CVCC)",
+          "school_term": "Summer Term",
+          "gpcs": [],
+          "cew_read": [
+            "said",
+            "have",
+            "like",
+            "so"
+          ],
+          "school_words": [
+            "milk",
+            "tent",
+            "lamp",
+            "desk"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Final consonant clusters (milk, tent, lamp, desk)"
+        },
+        {
+          "id": "p4_w2",
+          "phase": 4,
+          "week": 2,
+          "label": "Phase 4 · Week 2 (CCVC)",
+          "school_term": "Summer Term",
+          "gpcs": [],
+          "cew_read": [
+            "do",
+            "some",
+            "come",
+            "were"
+          ],
+          "school_words": [
+            "frog",
+            "stop",
+            "swim",
+            "flag"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Initial consonant clusters (frog, stop, swim, flag)"
+        },
+        {
+          "id": "p4_w3",
+          "phase": 4,
+          "week": 3,
+          "label": "Phase 4 · Week 3 (Digraph Clusters)",
+          "school_term": "Summer Term",
+          "gpcs": [],
+          "cew_read": [
+            "there",
+            "little",
+            "one",
+            "when"
+          ],
+          "school_words": [
+            "train",
+            "spoon",
+            "shark",
+            "brush"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "Clusters with Phase 3 digraphs (train, spoon, shark, brush)"
+        },
+        {
+          "id": "p4_w4",
+          "phase": 4,
+          "week": 4,
+          "label": "Phase 4 · Week 4 (CCVCC & Polysyllabic)",
+          "school_term": "Summer Term",
+          "gpcs": [],
+          "cew_read": [
+            "out",
+            "what"
+          ],
+          "school_words": [
+            "crisp",
+            "stamp",
+            "lunchbox",
+            "starfish"
+          ],
+          "pronunciation_video": "https://www.youtube.com/watch?v=LlTw0oiLNys",
+          "focus": "5-sound words & two-syllable words (crisp, stamp, lunchbox, starfish)"
+        }
+      ]
+    }
+  ]
+}
